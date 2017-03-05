@@ -1,1 +1,1 @@
-Welcome to the totan-pinball wiki!
+# TOTAN (Tales Of The Arabian Nights) Pinball
