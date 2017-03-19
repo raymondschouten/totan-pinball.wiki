@@ -1,3 +1,5 @@
+![Tales of the Arabian Nights](https://github.com/raymondschouten/totan-pinball/blob/master/resources/wiki/logo.gif)
+
 # Tales of the Arabian Nights Pinball
 
 I've always liked pinball machines ever since I was little, and whenever I had the opportunity to play at one, I did. Although I never understood what I was supposed to do in order to "play" the game. For me, keeping the balls in the game for as long as possible was challenging enough.
