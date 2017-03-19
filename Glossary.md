@@ -2,6 +2,7 @@
 |-|-|
 |Apron / Bottom Arch||
 |Backbox|Kopkast|
+|Backglass||
 |Beer seal|Rubberstrip tussen lockbar en glasplaat|
 |Cabinet|Kast|
 |Coil (Solenoid)|Spoel|
