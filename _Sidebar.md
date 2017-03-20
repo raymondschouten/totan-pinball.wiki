@@ -1,1 +1,2 @@
 [Foreword](Foreword)
+[Glossary](Glossary)
