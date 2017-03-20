@@ -1,2 +1,2 @@
-[Foreword](Foreword)
+[Foreword](Foreword) \
 [Glossary](Glossary)
