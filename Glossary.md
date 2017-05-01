@@ -23,6 +23,7 @@
 |Jones Connector||
 |Lockdown Bar / Lockbar||
 |Lockdown Receiver Bar / Receiverbar||
+|Miter Joint|Verstek|
 |Pop Bumper||
 |Rear Guide Leg||
 |Rear Molding|Randje achter het speelveldglas|
