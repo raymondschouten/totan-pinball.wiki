@@ -1,7 +1,7 @@
-## TOTAN specific
+### TOTAN specific
 * http://www.flipperwinkel.nl/winkel/contents/nl/d129.html
 
-## Netherlands
+### Netherlands
 * http://www.pinballwizard.nl/
 * http://www.flipperwinkel.nl/winkel/index.html
 * http://www.ministryofpinball.nl/
@@ -17,7 +17,7 @@
 * http://www.kingpinparts.nl/products.html
 * http://www.pinballmagicinternational.nl/product-categorie/onderdelen/
 
-## Other
+### Other
 * http://www.actionpinball.com/
 * http://www.pinball.center/en/
 * http://www.marcospecialties.com/
