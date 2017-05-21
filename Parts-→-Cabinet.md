@@ -3,7 +3,7 @@
 ### Parts
 |Item|Description|Amount|
 |-|-|-|
-|1|[Lever Guide Assembly](https://github.com/raymondschouten/totan-pinball/wiki/Parts-%E2%86%92-Cabinet-%E2%86%92-Lever-Guide-Assembly)|1|
+|1|[Lever Guide Assembly](Parts-%E2%86%92-Cabinet-%E2%86%92-Lever-Guide-Assembly)|1|
 |11|Leg Assembly, Chrome|4|
 |12|Front Molding Assembly|1|
 |18|Side Molding Assembly|2|
