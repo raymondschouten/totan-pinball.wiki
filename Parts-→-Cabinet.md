@@ -4,7 +4,7 @@
 |Item|Description|Amount|
 |-|-|-|
 |1|[Lever Guide Assembly](Parts-%E2%86%92-Cabinet-%E2%86%92-Lever-Guide-Assembly)|1|
-|11|Leg Assembly, Chrome|4|
+|11|[Leg Assembly, Chrome](Parts-→-Cabinet-→-Leg-Assembly,-Chrome)|4|
 |12|Front Molding Assembly|1|
 |18|Side Molding Assembly|2|
 |21|Leg Plate|4|
