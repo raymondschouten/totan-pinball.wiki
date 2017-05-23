@@ -10,7 +10,7 @@
 |21|[Leg Plate](Parts-→-Cabinet-→-Leg-Plate)|4|
 |-|[Beer seal](Parts-→-Cabinet-→-Beer-seal)|1|
 |-|[Cabinet Protectors](Parts-→-Cabinet-→-Cabinet-Protectors)|4|
-|-|Leg Bolts|4|
+|-|[Leg Bolts](Parts-→-Cabinet-→-Leg-Bolts)|8|
 |-|Leg Leveler Adjuster, 3"|4|
 |-|Leg Rubbers|4|
 |-|Playfield Glass|1|
