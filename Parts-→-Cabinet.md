@@ -8,7 +8,7 @@
 |12|[Front Molding Assembly](Parts-→-Cabinet-→-Front-Molding-Assembly)|1|
 |18|[Side Molding Assembly](Parts-→-Cabinet-→-Side-Molding-Assembly)|2|
 |21|[Leg Plate](Parts-→-Cabinet-→-Leg-Plate)|4|
-|-|Beer seal|1|
+|-|[Beer seal](Parts-→-Cabinet-→-Beer-seal)|1|
 |-|Cabinet Protectors|4|
 |-|Leg Bolts|4|
 |-|Leg Leveler Adjuster, 3"|4|
