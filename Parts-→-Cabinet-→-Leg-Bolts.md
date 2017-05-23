@@ -8,4 +8,4 @@
 |[Flipperwinkel](http://www.flipperwinkel.nl/winkel/contents/nl/d133.html)|Pootbout goudgekleurd HUISMERK|€ 10,80 per 8|
 |[Flipperwinkel](http://www.flipperwinkel.nl/winkel/contents/nl/d133.html)|Pootbout verchroomd HUISMERK|€ 10,00 per 8|
 |[Pinballwizard](http://www.pinballwizard.nl/contents/nl/p593_poot_bout_leg_flipperkast_8_per_flipper_chrom_kleurig.html)|Pootbout|€ 10,32 per 8|
-|[Multigame](http://www.multigameshop.nl/flipperen/ijzerwaren/pootbout-verchroomd-standaard-3-8-16x2-1-2-9-5x635mm-acornhead-5-8-16mm.html)|Pootbout chroom Standaard: 3/8"-16x2-1/2"…|€ 10,40 per 8|
+|[Multigame](http://www.multigameshop.nl/flipperen/ijzerwaren/pootbout-verchroomd-standaard-3-8-16x2-1-2-9-5x635mm-acornhead-5-8-16mm.html)|Pootbout chroom Standaard: 3/8"-16x2-1/2" (9,5x635mm)…|€ 10,40 per 8|
