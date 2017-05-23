@@ -7,7 +7,7 @@
 |11|[Leg Assembly, Chrome](Parts-→-Cabinet-→-Leg-Assembly,-Chrome)|4|
 |12|[Front Molding Assembly](Parts-→-Cabinet-→-Front-Molding-Assembly)|1|
 |18|[Side Molding Assembly](Parts-→-Cabinet-→-Side-Molding-Assembly)|2|
-|21|Leg Plate|4|
+|21|[Leg Plate](Parts-→-Cabinet-→-Leg-Plate)|4|
 |-|Beer seal|1|
 |-|Cabinet Protectors|4|
 |-|Leg Bolts|4|
