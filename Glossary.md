@@ -5,12 +5,14 @@
 |Backglass||
 |Beer seal|Rubberstrip tussen lockbar en glasplaat|
 |Cabinet|Kast|
+|Cash Box|Geldkist|
 |Coil (Solenoid)|Spoel|
 |Coil Bracket||
 |Coil Piston||
 |Coil Sleeve||
 |Coil Stop||
-|Coin Door|Muntdeur|
+|Coin Door|Muntdeur||
+|Coin Mech
 |CNC Router||
 |Drop Target||
 |EOS (End of Stroke) Switch||
